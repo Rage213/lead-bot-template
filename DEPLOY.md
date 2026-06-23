@@ -40,6 +40,7 @@ nano .env
 BOT_TOKEN=токен_от_BotFather
 ADMIN_CHAT_ID=твой_chat_id
 BUSINESS_NAME=Студия записи
+CONTACT_USERNAME=@your_username
 ```
 
 `.env` не коммитится и должен жить только на VPS.

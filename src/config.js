@@ -1,7 +1,7 @@
 export const business = {
   name: process.env.BUSINESS_NAME || "ZayavkaOne",
   shortDescription: "Telegram-бот для услуг, цен и заявок без лишней переписки.",
-  contacts: "@your_username",
+  contacts: process.env.CONTACT_USERNAME || "@your_username",
   services: [
     {
       id: "site",
