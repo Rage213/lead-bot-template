@@ -1,6 +1,6 @@
 export const business = {
-  name: process.env.BUSINESS_NAME || "Студия записи",
-  shortDescription: "Запись на услуги, цены и быстрые заявки.",
+  name: process.env.BUSINESS_NAME || "ZayavkaOne",
+  shortDescription: "Telegram-бот для услуг, цен и заявок без лишней переписки.",
   contacts: "@your_username",
   services: [
     {
@@ -26,6 +26,11 @@ export const business = {
     ["Сколько занимает запуск?", "Простое демо можно собрать за 1-2 дня."],
     ["Можно поменять услуги?", "Да. Услуги и цены лежат в одном файле настроек."],
     ["Куда приходят заявки?", "В Telegram владельцу или менеджеру."]
+  ],
+  advantages: [
+    "клиент быстро выбирает услугу",
+    "заявка приходит владельцу в Telegram",
+    "меню и цены легко поменять под бизнес"
   ]
 };
 
